@@ -10,7 +10,7 @@ import edge_tts
 
 SET = sys.argv[1] if len(sys.argv) > 1 else "promo"
 VOICE = sys.argv[2] if len(sys.argv) > 2 else "ms-MY-OsmanNeural"
-RATE = "+8%" if SET == "promo" else "+10%"
+RATE = os.environ.get("RATE") or ("+8%" if SET == "promo" else "+10%")
 
 # Compliance: facts only (contents, MAL/Halal, units sold, price).
 # No disease, immunity or "body effect" claims (Medicines (Advertisement and Sale) Act 1956).

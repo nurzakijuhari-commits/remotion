@@ -2,486 +2,486 @@
  {
   "id": "mouth",
   "text": "Apa sebenarnya jadi pada habbatus sauda, selepas anda menelannya?",
-  "duration": 4.56,
+  "duration": 4.44,
   "words": [
    {
     "text": "Apa",
-    "start": 0.095458,
-    "end": 0.356833
+    "start": 0.097916,
+    "end": 0.389582
    },
    {
     "text": "sebenarnya",
-    "start": 0.379541,
-    "end": 0.902249
+    "start": 0.389583,
+    "end": 0.879166
    },
    {
     "text": "jadi",
-    "start": 0.925,
-    "end": 1.197708
+    "start": 0.879166,
+    "end": 1.077082
    },
    {
     "text": "pada",
-    "start": 1.220458,
-    "end": 1.379541
+    "start": 1.077083,
+    "end": 1.274999
    },
    {
     "text": "habbatus",
-    "start": 1.379541,
-    "end": 1.788624
+    "start": 1.275,
+    "end": 1.639583
    },
    {
     "text": "sauda",
-    "start": 1.788625,
-    "end": 2.175
+    "start": 1.639583,
+    "end": 2.129166
    },
    {
     "text": "selepas",
-    "start": 2.436375,
-    "end": 2.845458
+    "start": 2.410416,
+    "end": 2.837499
    },
    {
     "text": "anda",
-    "start": 2.845458,
-    "end": 3.118166
+    "start": 2.8375,
+    "end": 3.0875
    },
    {
     "text": "menelannya",
-    "start": 3.129541,
-    "end": 3.674999
+    "start": 3.0875,
+    "end": 3.733333
    }
   ]
  },
  {
   "id": "esophagus",
   "text": "Ia bergerak menuruni esofagus, terus ke perut.",
-  "duration": 3.648,
+  "duration": 3.72,
   "words": [
    {
     "text": "Ia",
-    "start": 0.095458,
-    "end": 0.322749
+    "start": 0.1,
+    "end": 0.391666
    },
    {
     "text": "bergerak",
-    "start": 0.334083,
-    "end": 0.754541
+    "start": 0.391666,
+    "end": 0.756249
    },
    {
     "text": "menuruni",
-    "start": 0.765916,
-    "end": 1.186374
+    "start": 0.75625,
+    "end": 1.1625
    },
    {
     "text": "esofagus",
-    "start": 1.186375,
-    "end": 1.94775
+    "start": 1.1625,
+    "end": 1.975
    },
    {
     "text": "terus",
-    "start": 2.106833,
-    "end": 2.379541
+    "start": 2.214583,
+    "end": 2.537499
    },
    {
     "text": "ke",
-    "start": 2.413625,
-    "end": 2.493166
+    "start": 2.5375,
+    "end": 2.63125
    },
    {
     "text": "perut",
-    "start": 2.504541,
-    "end": 2.834082
+    "start": 2.63125,
+    "end": 3.027083
    }
   ]
  },
  {
   "id": "stomach",
   "text": "Di dalam perut, ia dihadam, dan kandungannya dibebaskan.",
-  "duration": 4.128,
+  "duration": 4.392,
   "words": [
    {
     "text": "Di",
-    "start": 0.095458,
-    "end": 0.231833
+    "start": 0.097916,
+    "end": 0.243749
    },
    {
     "text": "dalam",
-    "start": 0.254541,
-    "end": 0.470457
+    "start": 0.24375,
+    "end": 0.483333
    },
    {
     "text": "perut",
-    "start": 0.504541,
-    "end": 0.811374
+    "start": 0.483333,
+    "end": 0.837499
    },
    {
     "text": "ia",
-    "start": 0.981833,
-    "end": 1.174999
+    "start": 1.0875,
+    "end": 1.316666
    },
    {
     "text": "dihadam",
-    "start": 1.197708,
-    "end": 1.709083
+    "start": 1.316666,
+    "end": 1.816666
    },
    {
     "text": "dan",
-    "start": 1.868166,
-    "end": 2.027249
+    "start": 2.0875,
+    "end": 2.30625
    },
    {
     "text": "kandungannya",
-    "start": 2.072708,
-    "end": 2.572708
+    "start": 2.30625,
+    "end": 2.827083
    },
    {
     "text": "dibebaskan",
-    "start": 2.595458,
-    "end": 3.277291
+    "start": 2.827083,
+    "end": 3.681249
    }
   ]
  },
  {
   "id": "villi",
   "text": "Di usus kecil, berjuta vili menyerap nutrien, termasuk sebatian daripada biji ini.",
-  "duration": 6.0,
+  "duration": 5.952,
   "words": [
    {
     "text": "Di",
-    "start": 0.095458,
-    "end": 0.265916
+    "start": 0.1,
+    "end": 0.297916
    },
    {
     "text": "usus",
-    "start": 0.277291,
-    "end": 0.674999
+    "start": 0.297916,
+    "end": 0.610416
    },
    {
     "text": "kecil",
-    "start": 0.709083,
-    "end": 1.129541
+    "start": 0.610416,
+    "end": 1.099999
    },
    {
     "text": "berjuta",
-    "start": 1.345458,
-    "end": 1.720458
+    "start": 1.329166,
+    "end": 1.756249
    },
    {
     "text": "vili",
-    "start": 1.765916,
-    "end": 2.027291
+    "start": 1.75625,
+    "end": 2.00625
    },
    {
     "text": "menyerap",
-    "start": 2.061375,
-    "end": 2.390916
+    "start": 2.00625,
+    "end": 2.360416
    },
    {
     "text": "nutrien",
-    "start": 2.402291,
-    "end": 2.936374
+    "start": 2.360416,
+    "end": 2.954166
    },
    {
     "text": "termasuk",
-    "start": 3.084083,
-    "end": 3.515916
+    "start": 3.225,
+    "end": 3.6625
    },
    {
     "text": "sebatian",
-    "start": 3.538625,
-    "end": 3.981791
+    "start": 3.6625,
+    "end": 4.141666
    },
    {
     "text": "daripada",
-    "start": 4.004541,
-    "end": 4.345457
+    "start": 4.141666,
+    "end": 4.485416
    },
    {
     "text": "biji",
-    "start": 4.368166,
-    "end": 4.709082
+    "start": 4.485416,
+    "end": 4.756249
    },
    {
     "text": "ini",
-    "start": 4.709083,
-    "end": 5.084083
+    "start": 4.75625,
+    "end": 5.245833
    }
   ]
  },
  {
   "id": "blood",
   "text": "Kemudian, ia dibawa oleh aliran darah, seperti nutrien lain.",
-  "duration": 4.752,
+  "duration": 4.92,
   "words": [
    {
     "text": "Kemudian",
-    "start": 0.095458,
-    "end": 0.652291
+    "start": 0.097916,
+    "end": 0.774999
    },
    {
     "text": "ia",
-    "start": 0.811375,
-    "end": 1.004541
+    "start": 1.004166,
+    "end": 1.202082
    },
    {
     "text": "dibawa",
-    "start": 1.015916,
-    "end": 1.345457
+    "start": 1.202083,
+    "end": 1.556249
    },
    {
     "text": "oleh",
-    "start": 1.345458,
-    "end": 1.663624
+    "start": 1.55625,
+    "end": 1.795833
    },
    {
     "text": "aliran",
-    "start": 1.663625,
-    "end": 2.061333
+    "start": 1.795833,
+    "end": 2.170833
    },
    {
     "text": "darah",
-    "start": 2.095458,
-    "end": 2.436374
+    "start": 2.170833,
+    "end": 2.587499
    },
    {
     "text": "seperti",
-    "start": 2.652291,
-    "end": 3.038666
+    "start": 2.858333,
+    "end": 3.285416
    },
    {
     "text": "nutrien",
-    "start": 3.084083,
-    "end": 3.527249
+    "start": 3.285416,
+    "end": 3.691666
    },
    {
     "text": "lain",
-    "start": 3.527291,
-    "end": 3.902291
+    "start": 3.691666,
+    "end": 4.212499
    }
   ]
  },
  {
   "id": "research",
   "text": "Sebatian utamanya, thymoquinone. Kajian makmal dan haiwan menunjukkan ia ada sifat antioksidan dan anti-radang. Kajian pada manusia masih diteruskan.",
-  "duration": 10.92,
+  "duration": 11.376,
   "words": [
    {
     "text": "Sebatian",
-    "start": 0.095458,
-    "end": 0.549999
+    "start": 0.097916,
+    "end": 0.639582
    },
    {
     "text": "utamanya",
-    "start": 0.55,
-    "end": 1.095458
+    "start": 0.639583,
+    "end": 1.316666
    },
    {
     "text": "thymoquinone",
-    "start": 1.243166,
-    "end": 2.084082
+    "start": 1.5875,
+    "end": 2.608333
    },
    {
     "text": "Kajian",
-    "start": 2.977291,
-    "end": 3.340916
+    "start": 3.297916,
+    "end": 3.693749
    },
    {
     "text": "makmal",
-    "start": 3.340916,
-    "end": 3.772749
+    "start": 3.69375,
+    "end": 4.079166
    },
    {
     "text": "dan",
-    "start": 3.795458,
-    "end": 3.965916
+    "start": 4.079166,
+    "end": 4.235416
    },
    {
     "text": "haiwan",
-    "start": 3.965916,
-    "end": 4.386374
+    "start": 4.235416,
+    "end": 4.568749
    },
    {
     "text": "menunjukkan",
-    "start": 4.386375,
-    "end": 4.920458
+    "start": 4.56875,
+    "end": 4.985416
    },
    {
     "text": "ia",
-    "start": 4.931833,
-    "end": 5.170458
+    "start": 4.985416,
+    "end": 5.318749
    },
    {
     "text": "ada",
-    "start": 5.170458,
-    "end": 5.340916
+    "start": 5.31875,
+    "end": 5.56875
    },
    {
     "text": "sifat",
-    "start": 5.375,
-    "end": 5.75
+    "start": 5.56875,
+    "end": 5.891666
    },
    {
     "text": "antioksidan",
-    "start": 5.772708,
-    "end": 6.477249
+    "start": 5.891666,
+    "end": 6.568749
    },
    {
     "text": "dan",
-    "start": 6.488625,
-    "end": 6.670458
+    "start": 6.56875,
+    "end": 6.7875
    },
    {
     "text": "anti-radang",
-    "start": 6.670458,
-    "end": 7.329541
+    "start": 6.7875,
+    "end": 7.558333
    },
    {
     "text": "Kajian",
-    "start": 8.193166,
-    "end": 8.579541
+    "start": 8.25625,
+    "end": 8.714583
    },
    {
     "text": "pada",
-    "start": 8.579541,
-    "end": 8.749999
+    "start": 8.714583,
+    "end": 8.922916
    },
    {
     "text": "manusia",
-    "start": 8.772708,
-    "end": 9.159083
+    "start": 8.922916,
+    "end": 9.443749
    },
    {
     "text": "masih",
-    "start": 9.181833,
-    "end": 9.454541
+    "start": 9.44375,
+    "end": 9.81875
    },
    {
     "text": "diteruskan",
-    "start": 9.477291,
-    "end": 10.090916
+    "start": 9.81875,
+    "end": 10.6625
    }
   ]
  },
  {
   "id": "lifestyle",
   "text": "Sebab itu, ramai mengamalkannya setiap hari, bersama gaya hidup sihat.",
-  "duration": 5.088,
+  "duration": 5.256,
   "words": [
    {
     "text": "Sebab",
-    "start": 0.095458,
-    "end": 0.402291
+    "start": 0.1,
+    "end": 0.464583
    },
    {
     "text": "itu",
-    "start": 0.413625,
-    "end": 0.731791
+    "start": 0.464583,
+    "end": 0.849999
    },
    {
     "text": "ramai",
-    "start": 1.015916,
-    "end": 1.334082
+    "start": 1.120833,
+    "end": 1.433333
    },
    {
     "text": "mengamalkannya",
-    "start": 1.356833,
-    "end": 1.981833
+    "start": 1.433333,
+    "end": 2.110416
    },
    {
     "text": "setiap",
-    "start": 2.015916,
-    "end": 2.322707
+    "start": 2.110416,
+    "end": 2.474999
    },
    {
     "text": "hari",
-    "start": 2.322708,
-    "end": 2.652249
+    "start": 2.475,
+    "end": 2.922916
    },
    {
     "text": "bersama",
-    "start": 2.879541,
-    "end": 3.231832
+    "start": 3.204166,
+    "end": 3.631249
    },
    {
     "text": "gaya",
-    "start": 3.277291,
-    "end": 3.561374
+    "start": 3.63125,
+    "end": 3.870833
    },
    {
     "text": "hidup",
-    "start": 3.584083,
-    "end": 3.845458
+    "start": 3.870833,
+    "end": 4.110416
    },
    {
     "text": "sihat",
-    "start": 3.868166,
-    "end": 4.288624
+    "start": 4.110416,
+    "end": 4.558332
    }
   ]
  },
  {
   "id": "product",
   "text": "Kapsul empat ratus miligram, berdaftar KKM dan Halal. Link di beg kuning.",
-  "duration": 6.528,
+  "duration": 6.504,
   "words": [
    {
     "text": "Kapsul",
-    "start": 0.095458,
-    "end": 0.527291
+    "start": 0.097916,
+    "end": 0.566666
    },
    {
     "text": "empat",
-    "start": 0.527291,
-    "end": 0.834124
+    "start": 0.566666,
+    "end": 0.847916
    },
    {
     "text": "ratus",
-    "start": 0.856833,
-    "end": 1.220458
+    "start": 0.847916,
+    "end": 1.160416
    },
    {
     "text": "miligram",
-    "start": 1.243166,
-    "end": 1.834082
+    "start": 1.160416,
+    "end": 1.743749
    },
    {
     "text": "berdaftar",
-    "start": 2.015916,
-    "end": 2.493207
+    "start": 2.025,
+    "end": 2.535416
    },
    {
     "text": "KKM",
-    "start": 2.55,
-    "end": 3.106833
+    "start": 2.535416,
+    "end": 2.983332
    },
    {
     "text": "dan",
-    "start": 3.129541,
-    "end": 3.311374
+    "start": 2.983333,
+    "end": 3.222916
    },
    {
     "text": "Halal",
-    "start": 3.311375,
-    "end": 3.743208
+    "start": 3.222916,
+    "end": 3.816666
    },
    {
     "text": "Link",
-    "start": 4.602291,
-    "end": 4.886374
+    "start": 4.504166,
+    "end": 4.858332
    },
    {
     "text": "di",
-    "start": 4.897708,
-    "end": 5.034083
+    "start": 4.858333,
+    "end": 5.004166
    },
    {
     "text": "beg",
-    "start": 5.056833,
-    "end": 5.261374
+    "start": 5.004166,
+    "end": 5.202082
    },
    {
     "text": "kuning",
-    "start": 5.284083,
-    "end": 5.670458
+    "start": 5.202083,
+    "end": 5.785416
    }
   ]
  }

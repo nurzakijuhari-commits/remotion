@@ -11,7 +11,7 @@ import {Esophagus3D, Mouth3D} from './journey/Throat';
 import {Bag, Captions, Chip, CutIn, Kicker, Vignette, wordFrame} from './Overlays';
 import voice from './voice-journey.json';
 
-export const journeyTimeline = makeTimeline(voice as VoiceLine[], {gap: 6, tail: 45, spoken: true});
+export const journeyTimeline = makeTimeline(voice as VoiceLine[], {gap: 5, tail: 36, spoken: true});
 export const JOURNEY_FRAMES = journeyTimeline.reduce((a, s) => a + s.durationInFrames, 0);
 
 const Stage: React.FC<{children: React.ReactNode}> = ({children}) => (
