@@ -161,7 +161,7 @@ export const Captions: React.FC<{line: VoiceLine}> = ({line}) => {
 // Word time (seconds into the line) -> frame inside the scene.
 export const wordFrame = (line: VoiceLine, index: number) => Math.round(line.words[index].start * FPS) + LEAD;
 
-const Chip: React.FC<{at: number; top: number; label: string; value: string; accent: string; from: 'left' | 'right'}> = ({at, top, label, value, accent, from}) => {
+export const Chip: React.FC<{at: number; top: number; label: string; value: string; accent: string; from: 'left' | 'right'}> = ({at, top, label, value, accent, from}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const s = spring({frame: frame - at, fps, config: {damping: 13, mass: 0.7}});
@@ -243,7 +243,7 @@ export const PriceCard: React.FC<{line: VoiceLine}> = ({line}) => {
 	);
 };
 
-const Bag: React.FC<{size: number}> = ({size}) => (
+export const Bag: React.FC<{size: number}> = ({size}) => (
 	<svg width={size} height={size} viewBox="0 0 100 100">
 		<path d="M30 34 C30 14 70 14 70 34" stroke="#111" strokeWidth="8" fill="none" strokeLinecap="round" />
 		<rect x="14" y="32" width="72" height="58" rx="12" fill={colors.yellow} stroke="#111" strokeWidth="6" />

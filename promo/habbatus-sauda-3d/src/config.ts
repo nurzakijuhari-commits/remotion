@@ -34,7 +34,9 @@ export const FPS = 30;
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
 
-export type SceneId = 'hook' | 'seeds' | 'capsule' | 'bottle' | 'trust' | 'price' | 'cta';
+export type SceneId =
+	| 'hook' | 'seeds' | 'capsule' | 'bottle' | 'trust' | 'price' | 'cta'
+	| 'mouth' | 'esophagus' | 'stomach' | 'villi' | 'blood' | 'research' | 'lifestyle' | 'product';
 
 export interface VoiceLine {
 	id: SceneId;
@@ -48,8 +50,6 @@ export const lines = voice as VoiceLine[];
 // Each scene lasts as long as its voice line plus a short breath.
 // The voice starts LEAD frames into the scene so the cut lands first.
 export const LEAD = 4;
-const GAP = 8;
-const TAIL = 30;
 
 export interface SceneTiming {
 	id: SceneId;
@@ -58,17 +58,21 @@ export interface SceneTiming {
 	line: VoiceLine;
 }
 
-export const timeline: SceneTiming[] = (() => {
+// `spoken` sizes scenes to the last spoken word instead of the clip length
+// (edge-tts clips end with ~0.85s of silence), for tighter pacing.
+export const makeTimeline = (ls: VoiceLine[], {gap, tail, spoken}: {gap: number; tail: number; spoken: boolean}) => {
 	let from = 0;
-	return lines.map((line, i) => {
-		const isLast = i === lines.length - 1;
-		const durationInFrames = Math.ceil(line.duration * FPS) + LEAD + GAP + (isLast ? TAIL : 0);
-		const t = {id: line.id, from, durationInFrames, line};
+	return ls.map((line, i) => {
+		const isLast = i === ls.length - 1;
+		const len = spoken ? line.words[line.words.length - 1].end + 0.15 : line.duration;
+		const durationInFrames = Math.ceil(len * FPS) + LEAD + gap + (isLast ? tail : 0);
+		const t: SceneTiming = {id: line.id, from, durationInFrames, line};
 		from += durationInFrames;
 		return t;
 	});
-})();
+};
 
+export const timeline = makeTimeline(lines, {gap: 8, tail: 30, spoken: false});
 export const TOTAL_FRAMES = timeline.reduce((a, s) => a + s.durationInFrames, 0);
 
 // Caption overrides: spoken numbers shown as digits.
@@ -78,4 +82,5 @@ export const captionMerges: [SceneId, number, number, string][] = [
 	['bottle', 0, 1, '60'],
 	['trust', 8, 9, '2 JUTA'],
 	['price', 3, 8, product.priceNow],
+	['product', 1, 3, '400MG'],
 ];
