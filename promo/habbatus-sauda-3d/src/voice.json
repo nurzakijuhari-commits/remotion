@@ -1,0 +1,376 @@
+[
+ {
+  "id": "hook",
+  "text": "Pernah tengok macam mana sebiji habbatus sauda jadi kapsul?",
+  "duration": 4.08,
+  "words": [
+   {
+    "text": "Pernah",
+    "start": 0.096291,
+    "end": 0.431957
+   },
+   {
+    "text": "tengok",
+    "start": 0.4435,
+    "end": 0.686541
+   },
+   {
+    "text": "macam",
+    "start": 0.698166,
+    "end": 0.975957
+   },
+   {
+    "text": "mana",
+    "start": 0.999083,
+    "end": 1.207416
+   },
+   {
+    "text": "sebiji",
+    "start": 1.230541,
+    "end": 1.612499
+   },
+   {
+    "text": "habbatus",
+    "start": 1.647208,
+    "end": 2.087041
+   },
+   {
+    "text": "sauda",
+    "start": 2.087041,
+    "end": 2.411124
+   },
+   {
+    "text": "jadi",
+    "start": 2.445833,
+    "end": 2.665749
+   },
+   {
+    "text": "kapsul",
+    "start": 2.700458,
+    "end": 3.198124
+   }
+  ]
+ },
+ {
+  "id": "seeds",
+  "text": "Semuanya bermula dengan biji Nigella sativa, atau jintan hitam.",
+  "duration": 4.584,
+  "words": [
+   {
+    "text": "Semuanya",
+    "start": 0.096291,
+    "end": 0.559249
+   },
+   {
+    "text": "bermula",
+    "start": 0.570833,
+    "end": 0.941208
+   },
+   {
+    "text": "dengan",
+    "start": 0.964333,
+    "end": 1.161083
+   },
+   {
+    "text": "biji",
+    "start": 1.18425,
+    "end": 1.49675
+   },
+   {
+    "text": "Nigella",
+    "start": 1.554625,
+    "end": 1.855541
+   },
+   {
+    "text": "sativa",
+    "start": 1.878708,
+    "end": 2.341666
+   },
+   {
+    "text": "atau",
+    "start": 2.573166,
+    "end": 2.839374
+   },
+   {
+    "text": "jintan",
+    "start": 2.897208,
+    "end": 3.244416
+   },
+   {
+    "text": "hitam",
+    "start": 3.244458,
+    "end": 3.742124
+   }
+  ]
+ },
+ {
+  "id": "capsule",
+  "text": "Biji ini diproses dan diisi ke dalam kapsul. Empat ratus miligram setiap satu.",
+  "duration": 6.504,
+  "words": [
+   {
+    "text": "Biji",
+    "start": 0.096291,
+    "end": 0.478249
+   },
+   {
+    "text": "ini",
+    "start": 0.47825,
+    "end": 0.756041
+   },
+   {
+    "text": "diproses",
+    "start": 0.767583,
+    "end": 1.346291
+   },
+   {
+    "text": "dan",
+    "start": 1.381,
+    "end": 1.554625
+   },
+   {
+    "text": "diisi",
+    "start": 1.577791,
+    "end": 1.994457
+   },
+   {
+    "text": "ke",
+    "start": 2.017583,
+    "end": 2.133333
+   },
+   {
+    "text": "dalam",
+    "start": 2.144916,
+    "end": 2.330082
+   },
+   {
+    "text": "kapsul",
+    "start": 2.364833,
+    "end": 2.827791
+   },
+   {
+    "text": "Empat",
+    "start": 3.703708,
+    "end": 3.981499
+   },
+   {
+    "text": "ratus",
+    "start": 4.004625,
+    "end": 4.386583
+   },
+   {
+    "text": "miligram",
+    "start": 4.421291,
+    "end": 4.895832
+   },
+   {
+    "text": "setiap",
+    "start": 4.907416,
+    "end": 5.219916
+   },
+   {
+    "text": "satu",
+    "start": 5.2315,
+    "end": 5.578708
+   }
+  ]
+ },
+ {
+  "id": "bottle",
+  "text": "Enam puluh kapsul, dalam satu botol MEXBLU.",
+  "duration": 3.528,
+  "words": [
+   {
+    "text": "Enam",
+    "start": 0.096291,
+    "end": 0.362499
+   },
+   {
+    "text": "puluh",
+    "start": 0.385666,
+    "end": 0.570832
+   },
+   {
+    "text": "kapsul",
+    "start": 0.617125,
+    "end": 1.10325
+   },
+   {
+    "text": "dalam",
+    "start": 1.276833,
+    "end": 1.519874
+   },
+   {
+    "text": "satu",
+    "start": 1.519916,
+    "end": 1.774541
+   },
+   {
+    "text": "botol",
+    "start": 1.786125,
+    "end": 2.133333
+   },
+   {
+    "text": "MEXBLU",
+    "start": 2.144916,
+    "end": 2.607874
+   }
+  ]
+ },
+ {
+  "id": "trust",
+  "text": "Ada nombor MAL KKM dan logo Halal. Lebih dua juta unit dah terjual.",
+  "duration": 6.216,
+  "words": [
+   {
+    "text": "Ada",
+    "start": 0.096291,
+    "end": 0.350916
+   },
+   {
+    "text": "nombor",
+    "start": 0.397208,
+    "end": 0.732874
+   },
+   {
+    "text": "MAL",
+    "start": 0.756,
+    "end": 0.9875
+   },
+   {
+    "text": "KKM",
+    "start": 1.033791,
+    "end": 1.612499
+   },
+   {
+    "text": "dan",
+    "start": 1.647208,
+    "end": 1.820833
+   },
+   {
+    "text": "logo",
+    "start": 1.832416,
+    "end": 2.133332
+   },
+   {
+    "text": "Halal",
+    "start": 2.144916,
+    "end": 2.596291
+   },
+   {
+    "text": "Lebih",
+    "start": 3.460666,
+    "end": 3.738457
+   },
+   {
+    "text": "dua",
+    "start": 3.784708,
+    "end": 3.969874
+   },
+   {
+    "text": "juta",
+    "start": 4.016208,
+    "end": 4.259249
+   },
+   {
+    "text": "unit",
+    "start": 4.305541,
+    "end": 4.594874
+   },
+   {
+    "text": "dah",
+    "start": 4.594916,
+    "end": 4.780082
+   },
+   {
+    "text": "terjual",
+    "start": 4.791666,
+    "end": 5.312499
+   }
+  ]
+ },
+ {
+  "id": "price",
+  "text": "Harga sekarang cuma tiga puluh ringgit lima puluh sen.",
+  "duration": 3.696,
+  "words": [
+   {
+    "text": "Harga",
+    "start": 0.096291,
+    "end": 0.431957
+   },
+   {
+    "text": "sekarang",
+    "start": 0.455083,
+    "end": 0.790749
+   },
+   {
+    "text": "cuma",
+    "start": 0.848625,
+    "end": 1.091666
+   },
+   {
+    "text": "tiga",
+    "start": 1.137958,
+    "end": 1.346291
+   },
+   {
+    "text": "puluh",
+    "start": 1.369458,
+    "end": 1.577791
+   },
+   {
+    "text": "ringgit",
+    "start": 1.624083,
+    "end": 1.948166
+   },
+   {
+    "text": "lima",
+    "start": 1.948166,
+    "end": 2.202791
+   },
+   {
+    "text": "puluh",
+    "start": 2.225916,
+    "end": 2.422666
+   },
+   {
+    "text": "sen",
+    "start": 2.43425,
+    "end": 2.839333
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "text": "Tekan beg kuning, dapatkan sekarang!",
+  "duration": 2.856,
+  "words": [
+   {
+    "text": "Tekan",
+    "start": 0.096291,
+    "end": 0.397207
+   },
+   {
+    "text": "beg",
+    "start": 0.420375,
+    "end": 0.617125
+   },
+   {
+    "text": "kuning",
+    "start": 0.628708,
+    "end": 1.010666
+   },
+   {
+    "text": "dapatkan",
+    "start": 1.137958,
+    "end": 1.554624
+   },
+   {
+    "text": "sekarang",
+    "start": 1.566208,
+    "end": 1.982874
+   }
+  ]
+ }
+]
