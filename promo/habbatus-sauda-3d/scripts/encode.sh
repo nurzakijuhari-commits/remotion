@@ -16,7 +16,7 @@ ffmpeg -y -loglevel error -i "$IN" \
 	-af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 44100 -c:a aac -b:a 160k \
 	-movflags +faststart -metadata title="MEXBLU Habbatus Sauda 3D promo" "$OUT"
 
-# Cover: the capsule hero shot just after it snaps shut
-ffmpeg -y -loglevel error -ss 13.2 -i "$OUT" -frames:v 1 -q:v 2 out/cover.jpg
+# Cover: the price slam
+ffmpeg -y -loglevel error -ss 30.5 -i "$OUT" -frames:v 1 -q:v 2 out/cover.jpg
 
 ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt -show_entries format=duration,size -of compact "$OUT"
